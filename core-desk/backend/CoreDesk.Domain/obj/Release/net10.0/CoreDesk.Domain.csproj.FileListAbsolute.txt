@@ -1,0 +1,12 @@
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/bin/Release/net10.0/CoreDesk.Domain.deps.json
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/bin/Release/net10.0/CoreDesk.Domain.dll
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/bin/Release/net10.0/CoreDesk.Domain.pdb
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/obj/Release/net10.0/CoreDesk.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/obj/Release/net10.0/CoreDesk.Domain.AssemblyInfoInputs.cache
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/obj/Release/net10.0/CoreDesk.Domain.AssemblyInfo.cs
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/obj/Release/net10.0/CoreDesk.Domain.csproj.CoreCompileInputs.cache
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/obj/Release/net10.0/CoreDesk.Domain.sourcelink.json
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/obj/Release/net10.0/CoreDesk.Domain.dll
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/obj/Release/net10.0/refint/CoreDesk.Domain.dll
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/obj/Release/net10.0/CoreDesk.Domain.pdb
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Domain/obj/Release/net10.0/ref/CoreDesk.Domain.dll

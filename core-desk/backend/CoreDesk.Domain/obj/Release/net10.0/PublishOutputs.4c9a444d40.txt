@@ -1,0 +1,3 @@
+/Users/resulersurer/Desktop/Projects/core-desk/backend/publish/CoreDesk.Domain.dll
+/Users/resulersurer/Desktop/Projects/core-desk/backend/publish/CoreDesk.Domain.deps.json
+/Users/resulersurer/Desktop/Projects/core-desk/backend/publish/CoreDesk.Domain.pdb

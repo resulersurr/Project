@@ -1,0 +1,16 @@
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/bin/Release/net10.0/CoreDesk.Application.deps.json
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/bin/Release/net10.0/CoreDesk.Application.dll
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/bin/Release/net10.0/CoreDesk.Application.pdb
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/bin/Release/net10.0/CoreDesk.Domain.dll
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/bin/Release/net10.0/CoreDesk.Domain.pdb
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/CoreDesk.Application.csproj.AssemblyReference.cache
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/CoreDesk.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/CoreDesk.Application.AssemblyInfoInputs.cache
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/CoreDesk.Application.AssemblyInfo.cs
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/CoreDesk.Application.csproj.CoreCompileInputs.cache
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/CoreDesk.Application.sourcelink.json
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/CoreDesk.DB968AAC.Up2Date
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/CoreDesk.Application.dll
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/refint/CoreDesk.Application.dll
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/CoreDesk.Application.pdb
+/Users/resulersurer/Desktop/Projects/core-desk/backend/CoreDesk.Application/obj/Release/net10.0/ref/CoreDesk.Application.dll
